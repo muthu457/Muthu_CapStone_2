@@ -1,0 +1,14 @@
+tools:
+  get_certified_schema:
+    input: [domain]
+    output: [tables, columns, certifications, freshness]
+  get_metric_definition:
+    input: [metric_name]
+    output: [formula, grain, allowed_dims, source_tables]
+  execute_readonly_sql:
+    input: [sql, user_context, query_tags]
+    output: [rows, runtime_ms, row_count, applied_policies, provenance]
+policies:
+  enforce_rls: true
+  enforce_pii: true
+  readonly_only: true

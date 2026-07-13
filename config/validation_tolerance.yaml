@@ -1,0 +1,16 @@
+validation:
+  max_auto_retries: 2
+  tolerances:
+    currency_abs: 10
+    currency_rel_pct: 0.01
+    ratio_abs_pp: 0.1
+  required_checks:
+    - aggregate_reconciliation
+    - product_rollup
+    - metric_formula
+    - period_filter
+    - region_filter
+    - join_cardinality
+    - contribution_math
+  block_on_fail: true
+  hitl_on_exhausted_retries: true

@@ -1,0 +1,2 @@
+{"question":"Why did margin drop in the Northeast last quarter, and which products drove it?","expected":{"validation_status":"PASS","region":"Northeast"}}
+{"question":"Which products improved margin this quarter?","expected":{"validation_status":"PASS"}}

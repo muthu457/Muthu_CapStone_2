@@ -1,0 +1,17 @@
+sql_policy:
+  blocked_operations:
+    - INSERT
+    - UPDATE
+    - DELETE
+    - MERGE
+    - DROP
+    - ALTER
+    - CREATE
+    - TRUNCATE
+    - GRANT
+    - REVOKE
+  certified_tables_only: true
+  max_rows: 50000
+  max_runtime_s: 30
+  allow_select_star: false
+  require_single_statement: true

@@ -1,0 +1,24 @@
+router:
+  default_timeout_s: 25
+  retries: 3
+  backoff: exponential
+  models:
+    planner_strong:
+      provider: azure_openai
+      model: gpt-4.1
+      fallback: [anthropic_claude_sonnet]
+    validator_strong:
+      provider: azure_openai
+      model: gpt-4.1
+      fallback: [anthropic_claude_sonnet]
+    sql_fast:
+      provider: openai
+      model: openrouter/openai/gpt-4o-mini
+      fallback: [openrouter/openai/gpt-4o-mini]
+    narrator_cheap:
+      provider: openai
+      model: openrouter/openai/gpt-4o-mini
+      fallback: [anthropic_haiku]
+cost_tracking:
+  enabled: true
+  emit_per_agent: true

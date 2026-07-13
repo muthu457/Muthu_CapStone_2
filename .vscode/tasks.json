@@ -1,0 +1,16 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "build-demo-ppt",
+			"type": "shell",
+			"command": "C:/Program Files/Python312/python.exe",
+			"args": [
+				"scripts/build_project_demo_ppt.py"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}

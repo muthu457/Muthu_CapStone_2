@@ -1,0 +1,13 @@
+langsmith:
+  project: talk-to-data-capstone
+  tags: [track-b, production-blueprint]
+  capture:
+    - question_id
+    - user_context_hash
+    - agent_steps
+    - sql_fingerprints
+    - validation_status
+    - retries
+    - cost_usd
+    - latency_ms
+    - guardrail_events

@@ -1,0 +1,19 @@
+agents:
+  planner:
+    model_ref: planner_strong
+    temperature: 0.1
+    output_schema: planner_plan_v1
+  sql:
+    model_ref: sql_fast
+    temperature: 0.0
+    output_schema: sql_bundle_v1
+  validator:
+    model_ref: validator_strong
+    temperature: 0.0
+    output_schema: validation_report_v1
+  visualization:
+    model_ref: narrator_cheap
+    mode: rules_first
+  narrator:
+    model_ref: narrator_cheap
+    temperature: 0.2
